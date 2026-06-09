@@ -2,6 +2,8 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
+    <AssemblyName>DelmolinoXwaPilotEditor</AssemblyName>
+    <RootNamespace>XwaPilotEditor</RootNamespace>
     <TargetFramework>net48</TargetFramework>
     <LangVersion>10.0</LangVersion>
     <Nullable>disable</Nullable>

@@ -7,7 +7,7 @@
         xmlns:pilot="clr-namespace:JeremyAnsel.Xwa.Pilot;assembly=JeremyAnsel.Xwa.Pilot"
         mc:Ignorable="d"
         d:DataContext="{d:DesignInstance local:MainWindow}"
-        Title="{Binding PilotFileName, StringFormat='Xwa Pilot Editor {0}', FallbackValue='Xwa Pilot Editor'}"
+        Title="{Binding PilotFileName, StringFormat='Delmolino Xwa Pilot Editor {0}', FallbackValue='Delmolino Xwa Pilot Editor'}"
         Height="500"
         Width="850"
         UseLayoutRounding="True"
